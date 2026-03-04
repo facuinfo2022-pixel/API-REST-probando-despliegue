@@ -1,0 +1,17 @@
+
+[
+ {
+    "id":1,
+    "name":"API REST",
+    "description":"nada",
+    "tipo": ["GET", "POST", "PUT", "DELETE"]
+ },
+ {
+    "id":2,
+    "name":"Routing",
+    "description":"nada",
+    "tipo": ["GET", "POST"]
+ }
+
+
+]

@@ -1,0 +1,37 @@
+GET http://localhost:3000/datos
+
+###
+
+GET http://localhost:3000/datos/1
+
+###
+
+POST http://localhost:3000/datos
+Content-Type: application/json
+
+{
+    "name": "Santiago",
+    "description": "Desarrollador de software",
+    "tipo": "POST"
+}
+
+###
+//usamos PATCH para actualizar parcialmente un recurso, en este caso el recurso con id 1
+PATCH http://localhost:3000/datos/2
+Content-Type: application/json
+
+{
+    "id":13,
+    //por ejemplo si nosotros enviamos el ID
+    //no va a pasar nada ya que no tiene permiso para modificar el ID;
+    //ya que este no se esta validando.
+    //aunque nosotros pasemos el ID, el servidor no lo va a modificar
+    //y simplemente lo va a ignorar.
+    "description": "Desarrollador de software senior"
+}
+
+###
+
+//GET http://localhost:3000/datos?tipo=GET
+//este seria en el caso en que quisieramos enviar un query param
+//, pero no lo estamos usando en el codigo, asi que lo comento para no generar confusion
